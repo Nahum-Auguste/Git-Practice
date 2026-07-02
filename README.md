@@ -1,3 +1,5 @@
+#### To view in preview mode, do CTRL + SHIFT + V
+
 ### NOTE:
 "--" denotes boolean flags in an terminal. A singular - next to a word for example will try to break each letter into their own flags. Ex: -oneline into -o, -n, -e, ... -e. ALSO, a standalone "--" by itself means that everything after it is not an option, allowing you to mention file names with dashes in the start of them for example.
 
@@ -21,3 +23,9 @@ This commits your stages changes and allows you to enter a message inline. Note 
 
 ### ```git log``` and ```git log --oneline```
 git log will output your commit history of the branch you are on. The --oneline flag will prune the results, showing the pruned commit hashes and their titles.
+
+### ```git remote add origin <url>```
+remote lets git know we are configuring settings for a cloud server location rather than locally. add will register a new link path destination. origin is a nickname for the cloud repo, and it can be named anything. the url represents where the empty github project is hosted.
+
+### ```git push -u origin main```
+push tells the computer to upload the local commits to the live Github. -u stands for upstram, and builds a permanent relationhip tracking link between the local and cloud branch. Because of this link, from now on you only have to type git push and it knows where to send it. origin is the nickname mapping to the github url that tells Git where the files will be sent. main tells git which local branch data will be uploaded and this MUST be specified for the very FIRST TIME.
